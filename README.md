@@ -49,3 +49,36 @@ pip install -r requirements.txt
 
 # 4. Run the application  
 python app.py  
+
+Open your browser and go to http://localhost:5000/ (or the port shown) to use the web interface.
+
+Usage
+
+Navigate to the upload page.
+
+Upload a lung image (CT scan / X-ray) conforming to size/format guidelines.
+
+Submit for prediction.
+
+View the result: the model will indicate whether the input image likely represents a benign or malignant case (plus probability/score if implemented).
+
+Use the results for further medical evaluation (not a substitute for professional diagnosis).
+
+Dataset
+
+The dataset folder dataset/ contains the image files used for training.
+(You should replace this bullet with specific details: e.g., “Contains 1,000 CT-scan images (500 benign, 500 malignant) from [source]…”)
+
+Model Training & Saving
+
+Training was carried out in the Jupyter notebook Lungscancer.ipynb.
+
+Preprocessing steps include resizing to (224×224), normalization, and train-test split (80/20).
+
+A model was trained (describe architecture if known) achieving an accuracy of ~XX% (update with your actual metric).
+
+After evaluation, the model was saved as model.pkl.
+
+The web application loads this serialized model to serve predictions in real time.
+
+Application Structure
