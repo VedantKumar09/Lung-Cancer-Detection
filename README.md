@@ -49,6 +49,7 @@ pip install -r requirements.txt
 
 # 4. Run the application  
 python app.py  
+←
 
 Open your browser and go to http://localhost:5000/ (or the port shown) to use the web interface.
 
