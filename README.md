@@ -1,5 +1,5 @@
 # Lung Cancer Detection  
-An AI-powered web application for early detection of lung cancer using CT / image data and machine learning, developed by Vedant Kumar.
+An AI-powered web application for early detection of lung cancer using CT / image data and machine learning.
 
 ## Table of Contents  
 - [Overview](#overview)  
